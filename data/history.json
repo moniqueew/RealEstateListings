@@ -1,0 +1,742 @@
+[
+  {
+    "id": "e80b770c-996c-4d1c-bac7-873f23223a14",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:36:59.703Z"
+  },
+  {
+    "id": "c9fccbe0-e110-4b29-8020-d075496551d5",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:37:01.616Z"
+  },
+  {
+    "id": "77ab12c4-b8d9-4b46-acc3-f30a26ca85b2",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:37:02.224Z"
+  },
+  {
+    "id": "05739556-2eb3-492f-97e9-bfd3ed9bb103",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:37:04.944Z"
+  },
+  {
+    "id": "aaee9391-09c3-4930-9bf0-d25f4a4e1fb7",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:37:06.955Z"
+  },
+  {
+    "id": "dd5c3c80-3d55-4915-98fe-a525b39afdba",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:37:08.239Z"
+  },
+  {
+    "id": "55f3b8d0-b922-48a3-b6d5-e5927047df81",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:37:08.757Z"
+  },
+  {
+    "id": "33da0e5e-1819-41d9-b0f1-f7fe93531bd4",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:37:08.922Z"
+  },
+  {
+    "id": "c36f8dbb-8fd7-46cf-9f74-9cae2639cb07",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:37:09.211Z"
+  },
+  {
+    "id": "54c3bff9-6720-4615-95f3-3d98641793d8",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:38:42.545Z"
+  },
+  {
+    "id": "6c22ef5e-459e-46b3-a697-95ba8c13a0e8",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:39:18.554Z"
+  },
+  {
+    "id": "ce24ddeb-2730-4708-b154-2f4ff7fdabca",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:39:22.179Z"
+  },
+  {
+    "id": "84aba72a-7d34-4a6c-bca9-934c7e0f2a04",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:41:07.723Z"
+  },
+  {
+    "id": "52c2d05d-e014-4802-a23d-db5c2f2be506",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:41:08.436Z"
+  },
+  {
+    "id": "8565df9f-d3a5-4c2c-8855-1ac3eef8c76d",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:41:25.525Z"
+  },
+  {
+    "id": "eb068a26-e95b-429b-ae2f-efbb058fbe0c",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:41:27.250Z"
+  },
+  {
+    "id": "c22dddbc-aaf4-4d6f-b9ff-9a8d363382c7",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:41:27.992Z"
+  },
+  {
+    "id": "025de8ab-6e9e-4cb3-b711-2b9048be6d72",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:41:47.597Z"
+  },
+  {
+    "id": "dd308979-81d8-4c4d-a74c-91ad686bb9ca",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:42:11.049Z"
+  },
+  {
+    "id": "e37c024b-087c-4094-97f6-21ae8af3cd2d",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:42:45.184Z"
+  },
+  {
+    "id": "fc545d15-0b97-4331-995e-e2cadc3e402d",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:45:04.919Z"
+  },
+  {
+    "id": "1bd5df8c-8546-4eb6-a44d-54c56061a03b",
+    "input": {
+      "price": 100000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 100000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 20000,
+      "loanAmount": 80000,
+      "monthlyPayment": 7107.9,
+      "totalPaid": 85294.84,
+      "overpayment": 5294.84,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:47:58.686Z"
+  },
+  {
+    "id": "ec706547-5dff-4a93-8cb0-b5e4d72259be",
+    "input": {
+      "price": 100000,
+      "downPayment": 15,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 100000,
+      "downPaymentPct": 15,
+      "downPaymentAmount": 15000,
+      "loanAmount": 85000,
+      "monthlyPayment": 7552.15,
+      "totalPaid": 90625.76,
+      "overpayment": 5625.76,
+      "lowDownPaymentWarning": true
+    },
+    "createdAt": "2026-12-13T08:48:03.748Z"
+  },
+  {
+    "id": "931c1719-3326-4223-96fc-4e94c3d89b75",
+    "input": {
+      "price": 100000,
+      "downPayment": 99,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 100000,
+      "downPaymentPct": 99,
+      "downPaymentAmount": 99000,
+      "loanAmount": 1000,
+      "monthlyPayment": 88.85,
+      "totalPaid": 1066.19,
+      "overpayment": 66.19,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:48:07.794Z"
+  },
+  {
+    "id": "2d239c00-980a-4c74-8d40-fdb62738c862",
+    "input": {
+      "price": 100000,
+      "downPayment": 20,
+      "annualRate": 80,
+      "term": 1
+    },
+    "result": {
+      "price": 100000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 20000,
+      "loanAmount": 80000,
+      "monthlyPayment": 9893.98,
+      "totalPaid": 118727.74,
+      "overpayment": 38727.74,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:48:30.895Z"
+  },
+  {
+    "id": "8a5929a0-3f3e-4ebb-99d9-29a503de7aeb",
+    "input": {
+      "price": 100000,
+      "downPayment": 20,
+      "annualRate": 80,
+      "term": 12
+    },
+    "result": {
+      "price": 100000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 20000,
+      "loanAmount": 80000,
+      "monthlyPayment": 5333.82,
+      "totalPaid": 768070.67,
+      "overpayment": 688070.67,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:48:35.384Z"
+  },
+  {
+    "id": "d3ef37b2-3cd6-4bcd-867d-cc94dc60eebd",
+    "input": {
+      "price": 100000,
+      "downPayment": 20,
+      "annualRate": 80,
+      "term": 50
+    },
+    "result": {
+      "price": 100000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 20000,
+      "loanAmount": 80000,
+      "monthlyPayment": 5333.33,
+      "totalPaid": 3200000,
+      "overpayment": 3120000,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:48:41.973Z"
+  },
+  {
+    "id": "1097291b-49ab-4b0e-a9c5-4bcffd8ad552",
+    "input": {
+      "price": 100000,
+      "downPayment": 15,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 100000,
+      "downPaymentPct": 15,
+      "downPaymentAmount": 15000,
+      "loanAmount": 85000,
+      "monthlyPayment": 7552.15,
+      "totalPaid": 90625.76,
+      "overpayment": 5625.76,
+      "lowDownPaymentWarning": true
+    },
+    "createdAt": "2026-12-13T08:49:02.036Z"
+  },
+  {
+    "id": "2ff61041-d1bd-4970-b81b-1cba655684a2",
+    "input": {
+      "price": 100000,
+      "downPayment": 15,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 100000,
+      "downPaymentPct": 15,
+      "downPaymentAmount": 15000,
+      "loanAmount": 85000,
+      "monthlyPayment": 7552.15,
+      "totalPaid": 90625.76,
+      "overpayment": 5625.76,
+      "lowDownPaymentWarning": true
+    },
+    "createdAt": "2026-12-13T08:53:27.389Z"
+  },
+  {
+    "id": "c1f66476-efda-4104-a026-eb54d8bdc3aa",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:53:38.434Z"
+  },
+  {
+    "id": "7979fe32-99a8-4823-abf3-1a314552ccd9",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:58:03.195Z"
+  },
+  {
+    "id": "6179e283-2168-4a82-a29c-c4c1ffa5dcb6",
+    "input": {
+      "price": 10000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 2000000,
+      "loanAmount": 8000000,
+      "monthlyPayment": 710790.31,
+      "totalPaid": 8529483.71,
+      "overpayment": 529483.71,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T08:58:07.959Z"
+  },
+  {
+    "id": "dd7826d0-3b91-4424-97a8-d087424ff523",
+    "input": {
+      "price": 10000000,
+      "downPayment": 19.99,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 19.99,
+      "downPaymentAmount": 1999000,
+      "loanAmount": 8001000,
+      "monthlyPayment": 710879.16,
+      "totalPaid": 8530549.9,
+      "overpayment": 529549.9,
+      "lowDownPaymentWarning": true
+    },
+    "createdAt": "2026-12-13T08:58:21.325Z"
+  },
+  {
+    "id": "36fa9925-9c8e-45bc-a7aa-28706b59c187",
+    "input": {
+      "price": 10000000,
+      "downPayment": 15,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 15,
+      "downPaymentAmount": 1500000,
+      "loanAmount": 8500000,
+      "monthlyPayment": 755214.7,
+      "totalPaid": 9062576.45,
+      "overpayment": 562576.45,
+      "lowDownPaymentWarning": true
+    },
+    "createdAt": "2026-12-13T08:58:24.649Z"
+  },
+  {
+    "id": "8e7ecbba-9b30-4289-93da-7d2400e1877a",
+    "input": {
+      "price": 10000000,
+      "downPayment": 19.99,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 10000000,
+      "downPaymentPct": 19.99,
+      "downPaymentAmount": 1999000,
+      "loanAmount": 8001000,
+      "monthlyPayment": 710879.16,
+      "totalPaid": 8530549.9,
+      "overpayment": 529549.9,
+      "lowDownPaymentWarning": true
+    },
+    "createdAt": "2026-12-13T08:58:28.436Z"
+  },
+  {
+    "id": "e3c65608-2929-4726-a9da-f4b73140fa6f",
+    "input": {
+      "price": 1000000,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 1000000,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 200000,
+      "loanAmount": 800000,
+      "monthlyPayment": 71079.03,
+      "totalPaid": 852948.37,
+      "overpayment": 52948.37,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T09:02:00.563Z"
+  },
+  {
+    "id": "9c6b4489-fe40-49a0-be2a-a392f113661f",
+    "input": {
+      "price": 123415131,
+      "downPayment": 20,
+      "annualRate": 12,
+      "term": 1
+    },
+    "result": {
+      "price": 123415131,
+      "downPaymentPct": 20,
+      "downPaymentAmount": 24683026.2,
+      "loanAmount": 98732104.8,
+      "monthlyPayment": 8772227.92,
+      "totalPaid": 105266734.98,
+      "overpayment": 6534630.18,
+      "lowDownPaymentWarning": false
+    },
+    "createdAt": "2026-12-13T09:06:35.250Z"
+  }
+]
