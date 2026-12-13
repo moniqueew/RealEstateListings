@@ -125,7 +125,6 @@ res.on('finish', () => {
         const items = Object.values(errors)
             .map((message) => `<li>${escapeHtml(message)}</li>`)
             .join('');
-            const statusClass = result.lowDownPaymentWarning ? 'status-warning' : 'status-ok';
             const feedback = `<section><h2>Check your input</h2><ul>${items}</ul></section>`;
 
     return sendHtml(res, 400, page.replace('</main>', () => `${feedback}</main>`));
@@ -208,7 +207,6 @@ res.on('finish', () => {
     }
 
     const input = Object.fromEntries(url.searchParams);
-    console.log('Received input:', input);
     const {ok, values, errors} = validateMortgageInput(input);
 
     if (!ok) {
