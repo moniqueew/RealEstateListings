@@ -12,3 +12,30 @@ export async function findById(id) {
 
     return properties.find(property => property.id === id);
 }
+
+async function writeProperties(properties) {
+    const content = JSON.stringify(properties, null, 2);
+
+    await writeFile(tempFile, content, 'utf8');
+
+    await rename(tempFile, propertiesFile);
+}
+
+export async function create(property) {
+    return enqueue(async () => {
+        const properties = await findAll();
+
+        const now = new Date().toISOString();
+
+        const newProperty = {
+            ...property,
+            id: randomUUID(),
+            createdAt: now,
+            updatedAt: now,
+        };
+        properties.push(newProperty);
+        await writeProperties(properties);
+
+        return newProperty;
+    });
+}
