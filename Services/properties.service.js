@@ -58,3 +58,42 @@ function validateQuery(query) {
         throw error;
     }
 }
+function validateBusinessRules(property) {
+    if (property.type === 'house' && property.rooms < 1) {
+        const error = new Error('Business rule violation');
+
+        error.name = 'ValidationError';
+
+        error.details = {
+            rooms: 'A house must have at least one room'
+        };
+        throw error
+    }
+}
+export async function createProperty(property) {
+    validateBusinessRules(property);
+
+    return propertyRepository.create(property)
+}
+
+export async function getPropertyById(id) {
+    return propertyRepository.findById(id)
+}
+export async function updateProperty(id, changes) {
+    const existingProperty = await propertyRepository.findById(id);
+
+    if (!existingProperty) {
+        return null;
+    }
+
+    const updatedProperty = {
+        ...existingProperty,
+        ...changes,
+    };
+    validateBusinessRules(updatedProperty);
+
+    return propertyRepository.update(id, changes);
+}
+export async function deleteProperty(id) {
+    return propertyRepository.remove(id)
+}
