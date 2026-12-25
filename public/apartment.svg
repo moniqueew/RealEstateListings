@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190">
+<defs><pattern id="windows" width="23" height="24" patternUnits="userSpaceOnUse"><rect width="15" height="17" fill="#32635f"/></pattern></defs>
+<path fill="#d2e3de" d="M0 0h400v190H0z"/><circle cx="93" cy="71" r="39" fill="#ffefcc"/>
+<g fill="#32635f"><path opacity=".18" d="M0 171V97h41v34h40v40h233v-56h22v-20h42v34h22v61H0z"/><path fill="#ffefcc" d="M87 171V65h94V31h112v140z"/><path d="M293 31l30 20v120h-30zM87 65l-19 20v86h19z"/><path fill="url(#windows)" d="M97 75h76v96H97zM191 42h93v129h-93z"/>
+<path d="M0 170h400v3H0zM35 172l13-50 14 50zm303 0 12-60 14 60zM66 172l8-38 10 38z"/></g></svg>
