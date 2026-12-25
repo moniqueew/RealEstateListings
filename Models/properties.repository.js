@@ -1,8 +1,8 @@
 import { randomUUID } from 'node:crypto';
 import { readFile, writeFile, rename } from 'node:fs/promises';
 
-const propertiesFile = new URL('../data/properties.json', import.meta.url);
-const tempFile = new URL('../data/properties.json.tmp', import.meta.url);
+const propertiesFile = process.env.PROPERTIES_FILE || new URL('../data/properties.json', import.meta.url);
+const tempFile = process.env.PROPERTIES_FILE ? propertiesFile + '.tmp' : new URL('../data/properties.json.tmp', import.meta.url);
 
 
 let propertiesQueue = Promise.resolve();
