@@ -1,0 +1,13 @@
+<%- include('../partials/header', {title:item.title}) %>
+<a href="/properties">← All properties</a>
+<% if (msg === 'created' || msg === 'updated') { %><p class="notice" role="status">Property <%= msg %>.</p><% } %>
+<section class="panel detail">
+<div class="drawing <%= item.type %>"><span>For <%= item.dealType %></span></div>
+<div><small><%= item.city %> · <%= item.type %></small>
+<h1><%= item.title %></h1>
+<strong><%= money(item.price) %><%= item.dealType === 'rent' ? ' / month' : '' %></strong>
+<dl><dt>Area</dt><dd><%= item.areaM2 %> m²</dd><dt>Rooms</dt><dd><%= item.rooms %></dd>
+<dt>Listed</dt><dd><%= item.createdAt.slice(0,10) %></dd><dt>Updated</dt><dd><%= item.updatedAt.slice(0,10) %></dd></dl>
+<div class="actions"><a class="button" href="/properties/<%= item.id %>/edit">Edit property</a>
+<form method="post" action="/properties/<%= item.id %>/delete" onsubmit="return confirm('Delete this property?')"><button class="danger">Delete</button></form></div></div></section>
+<%- include('../partials/footer') %>

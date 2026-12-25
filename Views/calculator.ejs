@@ -1,0 +1,14 @@
+<%- include('partials/header', {title:'Mortgage calculator'}) %>
+<section class="panel narrow"><small>Mortgage · KZT</small><h1>Mortgage calculator</h1>
+<form class="grid" method="get" action="/calculator">
+<% for (const [key,label,min,max,step] of [
+['price','Property price (₸)',Number.MIN_VALUE,null,'any'],['downPayment','Down payment (%)',0,99,'any'],
+['annualRate','Annual rate (%)',0,100,'any'],['term','Term (years)',1,50,1]]) { %>
+<label><%= label %><input type="number" name="<%= key %>" required min="<%= min %>" step="<%= step %>" <% if(max){ %>max="<%= max %>"<% } %> value="<%= input[key] ?? '' %>">
+<% if(errors[key]) { %><span class="error"><%= errors[key] %></span><% } %></label>
+<% } %><div class="actions wide"><button>Calculate</button><a href="/calculator">Reset</a></div></form>
+<% if (result) { %><hr><small>Monthly payment</small><h2><%= money(result.monthlyPayment) %></h2>
+<dl><dt>Loan amount</dt><dd><%= money(result.loanAmount) %></dd><dt>Total paid</dt><dd><%= money(result.totalPaid) %></dd>
+<dt>Overpayment</dt><dd><%= money(result.overpayment) %></dd></dl>
+<% if(result.lowDownPaymentWarning) { %><p class="error">Warning: down payment is below 20%.</p><% } } %>
+</section><%- include('partials/footer') %>

@@ -1,0 +1,111 @@
+[
+    {
+        "id": "538dffe5-4d55-4deb-be0a-3d7be27b8795",
+        "title": "Modern apartment by Aidos Jambulatov",
+        "type": "apartment",
+        "city": "Astana",
+        "areaM2": 75,
+        "rooms": 3,
+        "price": 35000000,
+        "dealType": "sale",
+        "createdAt": "2026-12-20T10:00:00.000Z",
+        "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+        "id": "88abbd8e-0342-4d79-92c1-06fc37614480",
+        "title": "Modern apartment",
+        "type": "apartment",
+        "city": "Uralsk",
+        "areaM2": 56,
+        "rooms": 2,
+        "price": 180000,
+        "dealType": "rent",
+        "createdAt": "2026-12-20T10:00:00.000Z",
+        "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+        "id": "9fd9a897-0903-4c68-a7c6-f2e32c133519",
+        "title": "Modern house",
+        "type": "house",
+        "city": "Kyzylorda",
+        "areaM2": 39,
+        "rooms": 1,
+        "price": 150000,
+        "dealType": "rent",
+        "createdAt": "2026-12-20T10:00:00.000Z",
+        "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+        "id": "979d16a4-8d06-4e3d-a122-624b9ee40919",
+        "title": "Modern office",
+        "type": "office",
+        "city": "Astana",
+        "areaM2": 55,
+        "rooms": 2,
+        "price": 350000,
+        "dealType": "rent",
+        "createdAt": "2026-12-20T10:00:00.000Z",
+        "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+        "id": "9813e020-6e3f-48e3-b22b-e31ab6f8f8aa",
+        "title": "Modern house",
+        "type": "house",
+        "city": "Almaty",
+        "areaM2": 125,
+        "rooms": 4,
+        "price": 650000,
+        "dealType": "rent",
+        "createdAt": "2026-12-20T10:00:00.000Z",
+        "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+        "id": "15da6373-5e90-4193-9a47-16191d4ebc85",
+        "title": "Modern apartment",
+        "type": "apartment",
+        "city": "Taraz",
+        "areaM2": 89,
+        "rooms": 3,
+        "price": 41000000,
+        "dealType": "sale",
+        "createdAt": "2026-12-20T10:00:00.000Z",
+        "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+        "id": "d15f9577-93cb-4493-822a-81000d09e89d",
+        "title": "Modern office",
+        "type": "office",
+        "city": "Almaty",
+        "areaM2": 60,
+        "rooms": 2,
+        "price": 400000,
+        "dealType": "rent",
+        "createdAt": "2026-12-20T10:00:00.000Z",
+        "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+        "id": "8b872451-78f1-4ccc-86f1-1e5f4e8b1da3",
+        "title": "Modern apartment",
+        "type": "apartment",
+        "city": "Uralsk",
+        "areaM2": 54,
+        "rooms": 1,
+        "price": 18800000,
+        "dealType": "sale",
+        "createdAt": "2026-12-20T10:00:00.000Z",
+        "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+        "id": "a81bb652-1301-4ea5-949a-e0706cc4ba48",
+        "title": "Modern apartment",
+        "type": "apartment",
+        "city": "Astana",
+        "areaM2": 69,
+        "rooms": 2,
+        "price": 23000000,
+        "dealType": "sale",
+        "createdAt": "2026-12-20T10:00:00.000Z",
+        "updatedAt": "2026-12-20T10:00:00.000Z"
+    }
+    
+]
