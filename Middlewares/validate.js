@@ -9,8 +9,12 @@ function parseField(raw, rules) {
     }
 
     if (rules.type === 'date') {
-        if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value) ||
-            !Number.isFinite(Date.parse(value)) || new Date(value).toISOString().slice(0, 10) !== value) {
+        if (
+            typeof value !== 'string' ||
+            !/^\d{4}-\d{2}-\d{2}$/.test(value) ||
+            !Number.isFinite(Date.parse(value)) ||
+            new Date(value).toISOString().slice(0, 10) !== value
+        ) {
             return { error: 'Use a valid date in YYYY-MM-DD format.' };
         }
     } else if (rules.type === 'string') {
@@ -19,13 +23,16 @@ function parseField(raw, rules) {
         if (value.length > rules.max) return { error: 'Maximum length: ' + rules.max };
         return { value };
     } else if (rules.type === 'number' || rules.type === 'integer') {
-        if (typeof value !== 'number' && (typeof value !== 'string' ||
-            !/^[+-]?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?$/i.test(value))) {
+        if (
+            typeof value !== 'number' &&
+            (typeof value !== 'string' || !/^[+-]?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?$/i.test(value))
+        ) {
             return { error: 'Enter a number.' };
         }
         const number = Number(value);
         if (!Number.isFinite(number)) return { error: 'Enter a finite number.' };
-        if (rules.type === 'integer' && !Number.isInteger(number)) return { error: 'Enter a whole number.' };
+        if (rules.type === 'integer' && !Number.isInteger(number))
+            return { error: 'Enter a whole number.' };
         return checkBounds(number, rules);
     } else if (rules.type !== undefined) {
         throw new TypeError('Unknown schema type: ' + rules.type);
@@ -34,6 +41,7 @@ function parseField(raw, rules) {
 }
 
 function checkBounds(value, rules) {
+    if (value <= rules.exclusiveMin) return { error: 'Must be greater than ' + rules.exclusiveMin };
     if (value < rules.min) return { error: 'Minimum: ' + rules.min };
     if (value > rules.max) return { error: 'Maximum: ' + rules.max };
     return { value };

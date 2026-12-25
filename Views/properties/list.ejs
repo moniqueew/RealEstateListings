@@ -19,7 +19,7 @@
 <div class="info"><small><%= item.city %> · <%= item.type %></small>
 <h2><%= item.title %></h2>
 <p><%= item.areaM2 %> m² · <%= item.rooms %> <%= item.rooms === 1 ? 'room' : 'rooms' %></p>
-<strong><%= money(item.price) %><%= item.dealType === 'rent' ? ' / month' : '' %></strong> ↗</div></a>
+<div class="amount"><strong><%= money(item.price) %><%= item.dealType === 'rent' ? ' / month' : '' %></strong> ↗</div></div></a>
 <% } %></div>
 <% if (!items.length) { %><p class="panel">No properties on this page. <a href="/properties">Show all properties</a></p><% } %>
 <% if (previous || next) { %><div class="bar pagination">

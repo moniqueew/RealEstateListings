@@ -1,21 +1,19 @@
-import * as propertyRepository from '../Models/properties.repository.js'
+import * as propertyRepository from '../Models/properties.repository.js';
 
 export async function getProperties(query = {}) {
-    validateQuery(query)
+    validateQuery(query);
     let properties = await propertyRepository.findAll();
 
     const q = query.q?.trim().toLowerCase();
 
     if (q) {
-        properties = properties.filter(property =>
-            property.title.toLowerCase().includes(q) ||
-            property.city.toLowerCase().includes(q)
+        properties = properties.filter(
+            (property) =>
+                property.title.toLowerCase().includes(q) || property.city.toLowerCase().includes(q),
         );
     }
     if (query.type) {
-        properties = properties.filter(property =>
-            property.type === query.type
-        );
+        properties = properties.filter((property) => property.type === query.type);
     }
 
     const sort = query.sort;
@@ -24,9 +22,7 @@ export async function getProperties(query = {}) {
     if (sort === 'price' || sort === 'areaM2') {
         const direction = order === 'desc' ? -1 : 1;
 
-        properties.sort((a, b) =>
-            (a[sort] - b[sort]) * direction
-        );
+        properties.sort((a, b) => (a[sort] - b[sort]) * direction);
     }
     return properties;
 }
@@ -51,8 +47,13 @@ function validateQuery(query) {
     }
     for (const key of ['page', 'limit']) {
         const raw = query[key];
-        if (raw !== undefined && (typeof raw !== 'string' || !/^[1-9]\d*$/.test(raw) ||
-            !Number.isSafeInteger(Number(raw)) || (key === 'limit' && Number(raw) > 100))) {
+        if (
+            raw !== undefined &&
+            (typeof raw !== 'string' ||
+                !/^[1-9]\d*$/.test(raw) ||
+                !Number.isSafeInteger(Number(raw)) ||
+                (key === 'limit' && Number(raw) > 100))
+        ) {
             errors[key] = key === 'limit' ? 'Limit must be 1–100.' : 'Page must be a positive integer.';
         }
     }
@@ -72,22 +73,22 @@ function validateBusinessRules(property) {
         error.name = 'ValidationError';
 
         error.details = {
-            rooms: 'A house must have at least one room'
+            rooms: 'A house must have at least one room',
         };
-        throw error
+        throw error;
     }
 }
 export async function createProperty(property) {
     validateBusinessRules(property);
 
-    return propertyRepository.create(property)
+    return propertyRepository.create(property);
 }
 
 export async function getPropertyById(id) {
-    return propertyRepository.findById(id)
+    return propertyRepository.findById(id);
 }
 export async function updateProperty(id, changes, loaded) {
-    const existingProperty = loaded ?? await propertyRepository.findById(id);
+    const existingProperty = loaded ?? (await propertyRepository.findById(id));
 
     if (!existingProperty) {
         return null;
@@ -102,5 +103,5 @@ export async function updateProperty(id, changes, loaded) {
     return propertyRepository.update(id, changes);
 }
 export async function deleteProperty(id) {
-    return propertyRepository.remove(id)
+    return propertyRepository.remove(id);
 }

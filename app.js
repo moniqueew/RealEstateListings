@@ -13,7 +13,7 @@ app.set('view engine', 'ejs');
 app.set('views', fileURLToPath(new URL('./Views/', import.meta.url)));
 app.locals.student = { name: 'Aidos Jambulatov', id: '254615', group: 'SE-2521' };
 const formatter = new Intl.NumberFormat('en-US', { maximumFractionDigits: 2 });
-app.locals.money = value => formatter.format(value) + ' ₸';
+app.locals.money = (value) => formatter.format(value) + ' ₸';
 
 app.use(express.urlencoded({ extended: false }));
 app.use(express.json());

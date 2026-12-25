@@ -1,17 +1,18 @@
 import { randomUUID } from 'node:crypto';
 import { readFile, writeFile, rename } from 'node:fs/promises';
 
-const propertiesFile = process.env.PROPERTIES_FILE || new URL('../data/properties.json', import.meta.url);
-const tempFile = process.env.PROPERTIES_FILE ? propertiesFile + '.tmp' : new URL('../data/properties.json.tmp', import.meta.url);
-
+const propertiesFile =
+    process.env.PROPERTIES_FILE || new URL('../data/properties.json', import.meta.url);
+const tempFile = process.env.PROPERTIES_FILE
+    ? propertiesFile + '.tmp'
+    : new URL('../data/properties.json.tmp', import.meta.url);
 
 let propertiesQueue = Promise.resolve();
 function enqueue(operation) {
     const task = propertiesQueue.then(operation);
-    propertiesQueue = task.catch(() => { });
+    propertiesQueue = task.catch(() => {});
     return task;
 }
-
 
 export async function findAll() {
     const content = await readFile(propertiesFile, 'utf8');
@@ -22,7 +23,7 @@ export async function findAll() {
 export async function findById(id) {
     const properties = await findAll();
 
-    return properties.find(property => property.id === id);
+    return properties.find((property) => property.id === id);
 }
 
 async function writeProperties(properties) {
@@ -56,9 +57,7 @@ export async function update(id, changes) {
     return enqueue(async () => {
         const properties = await findAll();
 
-        const index = properties.findIndex(
-            property => property.id === id
-        );
+        const index = properties.findIndex((property) => property.id === id);
         if (index === -1) {
             return null;
         }
@@ -81,9 +80,7 @@ export async function remove(id) {
     return enqueue(async () => {
         const properties = await findAll();
 
-        const index = properties.findIndex(
-            property => property.id === id
-        );
+        const index = properties.findIndex((property) => property.id === id);
         if (index === -1) {
             return null;
         }

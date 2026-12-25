@@ -3,8 +3,7 @@ import { validateMortgageInput } from '../lib/validate.js';
 
 export function calculator(req, res) {
     const input = req.query;
-    const render = (result = null, errors = {}) =>
-        res.render('calculator', { input, result, errors });
+    const render = (result = null, errors = {}) => res.render('calculator', { input, result, errors });
     if (!res.locals.api && !Object.keys(input).length) return render();
 
     const { values, errors } = validateMortgageInput(input);
@@ -12,7 +11,7 @@ export function calculator(req, res) {
         if (Array.isArray(input[field])) errors[field] = 'Enter a single value.';
     }
     const result = Object.keys(errors).length ? null : calculateMortgage(values);
-    if (result && !Object.values(result).every(x => typeof x === 'boolean' || Number.isFinite(x))) {
+    if (result && !Object.values(result).every((x) => typeof x === 'boolean' || Number.isFinite(x))) {
         errors.price = 'These values exceed the supported calculation range.';
     }
     if (Object.keys(errors).length) {
@@ -25,6 +24,7 @@ export function calculator(req, res) {
         error.details = errors;
         throw error;
     }
-    if (res.locals.api) return res.json({ input: values, result, calculatedAt: new Date().toISOString() });
+    if (res.locals.api)
+        return res.json({ input: values, result, calculatedAt: new Date().toISOString() });
     return render(result);
 }

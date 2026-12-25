@@ -2,46 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mortgage Calculator</title>
-    <link rel="stylesheet" href="/style.css">
+    <meta http-equiv="refresh" content="0; url=/calculator">
+    <title>Mortgage calculator</title>
 </head>
-<body>
-    <main class="calculator">
-        <h1>Mortgage Calculator</h1>
-
-        <form action="/calculate" method="post">
-            <div class="fields">
-                <div class="field">
-                    <label for="price">Property price (KZT)</label>
-                    <input id="price" name="price" type="number"
-                           min="0" step="any" placeholder="10000000" required>
-                </div>
-
-                <div class="field">
-                    <label for="downPayment">Down payment (%)</label>
-                    <input id="downPayment" name="downPayment" type="number"
-                           min="0" max="99" step="any" placeholder="20" required>
-                </div>
-
-                <div class="field">
-                    <label for="annualRate">Annual interest rate (%)</label>
-                    <input id="annualRate" name="annualRate" type="number"
-                           min="0" max="100" step="any" placeholder="12" required>
-                </div>
-
-                <div class="field">
-                    <label for="term">Term (years)</label>
-                    <input id="term" name="term" type="number"
-                           min="1" max="50" step="1" placeholder="1" required>
-                </div>
-            </div>
-
-            <button type="submit">Calculate mortgage</button>
-        </form>
-        <!-- Calculation_feedback -->
-
-         <footer>Variant 12 · Aidos Jambulatov · SE-2521 </footer>
-    </main>
-</body>
+<body><a href="/calculator">Open the mortgage calculator</a></body>
 </html>

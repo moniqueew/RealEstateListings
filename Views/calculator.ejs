@@ -2,7 +2,7 @@
 <section class="panel narrow"><small>Mortgage · KZT</small><h1>Mortgage calculator</h1>
 <form class="grid" method="get" action="/calculator">
 <% for (const [key,label,min,max,step] of [
-['price','Property price (₸)',0.01,null,'any'],['downPayment','Down payment (%)',0,99,'any'],
+['price','Property price (₸)',Number.MIN_VALUE,null,'any'],['downPayment','Down payment (%)',0,99,'any'],
 ['annualRate','Annual rate (%)',0,100,'any'],['term','Term (years)',1,50,1]]) { %>
 <label><%= label %><input type="number" name="<%= key %>" required min="<%= min %>" step="<%= step %>" <% if(max){ %>max="<%= max %>"<% } %> value="<%= input[key] ?? '' %>">
 <% if(errors[key]) { %><span class="error"><%= errors[key] %></span><% } %></label>

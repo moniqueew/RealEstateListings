@@ -1,25 +1,42 @@
 <% const heading = item ? 'Edit property' : 'Add property'; %>
-<%- include('../partials/header', {title:heading}) %>
-<section class="panel narrow"><small>Real estate · Listing</small><h1><%= heading %></h1>
-<% if (message) { %><p class="error" role="alert">Check the highlighted fields. <%= message %></p><% } %>
-<form class="grid" method="post" action="<%= item ? '/properties/'+item.id : '/properties' %>">
-<% for (const [field, rule] of Object.entries(schema)) {
-const value = values[field] ?? ''; %>
-<label class="<%= field === 'title' ? 'wide' : '' %>"><%= rule.label %>
-<% if (rule.type === 'enum') { %>
-<select name="<%= field %>" required aria-invalid="<%= !!errors[field] %>">
-<option value="">Select an option</option>
-<% for (const option of rule.values) { %>
-<option value="<%= option %>" <%= option === value ? 'selected' : '' %>><%= option %></option>
-<% } %></select>
-<% } else { %>
-<input name="<%= field %>" required value="<%= value %>" aria-invalid="<%= !!errors[field] %>"
-<% if (rule.type === 'string') { %>type="text" minlength="<%= rule.min %>" maxlength="<%= rule.max %>"
-<% } else { %>type="number" min="<%= rule.min %>" step="<%= rule.type === 'integer' ? 1 : 'any' %>"
-<% if (rule.max !== undefined) { %>max="<%= rule.max %>"<% } } %>>
-<% } %>
-<% if (errors[field]) { %><span class="error"><%= errors[field] %></span><% } %>
-</label><% } %>
-<div class="actions wide"><button><%= item ? 'Save changes' : 'Create property' %></button>
-<a href="<%= item ? '/properties/'+item.id : '/properties' %>">Cancel</a></div></form></section>
+<%- include('../partials/header', { title: heading }) %>
+<section class="panel narrow">
+    <small>Real estate · Listing</small>
+    <h1><%= heading %></h1>
+    <% if (message) { %>
+        <p class="error" role="alert">Check the highlighted fields. <%= message %></p>
+    <% } %>
+    <form class="grid" method="post" action="<%= item ? '/properties/' + item.id : '/properties' %>">
+        <% for (const [field, rule] of Object.entries(schema)) {
+            const value = values[field] ?? ''; %>
+            <label class="<%= field === 'title' ? 'wide' : '' %>">
+                <%= rule.label %>
+                <% if (rule.type === 'enum') { %>
+                    <select name="<%= field %>" required aria-invalid="<%= !!errors[field] %>">
+                        <option value="">Select an option</option>
+                        <% for (const option of rule.values) { %>
+                            <option value="<%= option %>" <%= option === value ? 'selected' : '' %>><%= option %></option>
+                        <% } %>
+                    </select>
+                <% } else if (rule.type === 'string') { %>
+                    <input type="text" name="<%= field %>" required value="<%= value %>"
+                           minlength="<%= rule.min %>" maxlength="<%= rule.max %>"
+                           aria-invalid="<%= !!errors[field] %>">
+                <% } else { %>
+                    <input type="number" name="<%= field %>" required value="<%= value %>"
+                           min="<%= rule.htmlMin ?? rule.min %>" step="<%= rule.type === 'integer' ? 1 : 'any' %>"
+                           <% if (rule.max !== undefined) { %>max="<%= rule.max %>"<% } %>
+                           aria-invalid="<%= !!errors[field] %>">
+                <% } %>
+                <% if (errors[field]) { %>
+                    <span class="error"><%= errors[field] %></span>
+                <% } %>
+            </label>
+        <% } %>
+        <div class="actions wide">
+            <button><%= item ? 'Save changes' : 'Create property' %></button>
+            <a href="<%= item ? '/properties/' + item.id : '/properties' %>">Cancel</a>
+        </div>
+    </form>
+</section>
 <%- include('../partials/footer') %>
