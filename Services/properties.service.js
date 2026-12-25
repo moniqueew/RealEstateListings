@@ -49,6 +49,13 @@ function validateQuery(query) {
     if (query.order !== undefined && !allowedOrder.includes(query.order)) {
         errors.order = 'Order must be asc or desc';
     }
+    for (const key of ['page', 'limit']) {
+        const raw = query[key];
+        if (raw !== undefined && (typeof raw !== 'string' || !/^[1-9]\d*$/.test(raw) ||
+            !Number.isSafeInteger(Number(raw)) || (key === 'limit' && Number(raw) > 100))) {
+            errors[key] = key === 'limit' ? 'Limit must be 1–100.' : 'Page must be a positive integer.';
+        }
+    }
     if (Object.keys(errors).length > 0) {
         const error = new Error('Invalid query parameters');
 
@@ -79,8 +86,8 @@ export async function createProperty(property) {
 export async function getPropertyById(id) {
     return propertyRepository.findById(id)
 }
-export async function updateProperty(id, changes) {
-    const existingProperty = await propertyRepository.findById(id);
+export async function updateProperty(id, changes, loaded) {
+    const existingProperty = loaded ?? await propertyRepository.findById(id);
 
     if (!existingProperty) {
         return null;
